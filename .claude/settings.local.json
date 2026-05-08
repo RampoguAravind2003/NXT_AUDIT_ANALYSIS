@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd \"/c/Users/Revanth's PC/OneDrive/Documents/Aravind/sgu/analtics/analytics.jsx\")",
+      "Bash(node -e ':*)"
+    ]
+  }
+}
